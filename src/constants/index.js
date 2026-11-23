@@ -1,8 +1,7 @@
 // Project images
+import leadForge from "../assets/images/projects/LeadForge.png";
 import scheduleX from "../assets/images/projects/scheduleX.png";
 import myPortfolio from "../assets/images/projects/myPortfolio.png";
-import Xpense from "../assets/images/projects/Xpense.png";
-import restReservation from "../assets/images/projects/restaurantReservation.png";
 import UberClone from "../assets/images/projects/UberClone.png";
 
 // Achievement images
@@ -108,12 +107,30 @@ export const EXPERIENCES = [
 
 export const PROJECTS = [
   {
-    title: "Restaurant Reservation Website",
-    image: restReservation,
+    title: "LeadForge — B2B Lead Generation & Research Platform",
+    image: leadForge,
     description:
-      "Developed a full-stack website that takes the hassle out of dining by enabling seamless online restaurant reservations. Featuring an intuitive and visually appealing UI paired with a robust and secure backend, this platform ensures a delightful user experience from booking to dining. Do come someday and enjoy your feast :)",
-    technologies: ["MongoDB", "Express", "React", "NodeJS"],
-    url: "https://restaurant-reservation-using-mern-stack.vercel.app",
+      "Built and deployed an end-to-end B2B lead generation platform using DDGS, HTTPX, and Beautiful Soup to discover companies and extract contact details. Implemented heuristic lead scoring and email validation through syntax checks, DNS MX lookups, and Hunter.io. Secured Supabase Auth with JWT verification and PostgreSQL RLS, and built lead management, filtering, analytics, CSV APIs, and per-user rate limiting. Integrated AWS S3 with IAM least-privilege permissions, server-side encryption, and five-minute presigned download URLs.",
+    technologies: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "FastAPI",
+      "Supabase PostgreSQL",
+      "Supabase Auth",
+      "Row-Level Security (RLS)",
+      "DDGS",
+      "HTTPX",
+      "Beautiful Soup",
+      "email-validator",
+      "dnspython",
+      "Hunter.io API",
+      "AWS S3",
+      "AWS IAM",
+      "boto3",
+    ],
+    url: "https://leadforge-pearl.vercel.app/",
   },
   {
     title: "Uber Clone",
@@ -136,17 +153,8 @@ export const PROJECTS = [
     image: myPortfolio,
     description:
       "A personal portfolio website showcasing my projects, skills, and contact information. Recursion exists :)",
-    technologies: ["HTML", "CSS", "React", "Tailwind"],
+    technologies: ["HTML", "CSS", "React", "Tailwind CSS"],
     url: "https://portfolio-of-darshansoni.vercel.app/",
-  },
-
-  {
-    title: "Trexpense - Expense Tracker",
-    image: Xpense,
-    description:
-      "This tracker keeps the track of user's expenses and provides weekly, monthly as well as yearly analysis via charts.",
-    technologies: ["HTML", "CSS", "JavaScript", "Django", "SQL"],
-    url: "https://github.com/Darshan-147/Expense-Tracker",
   },
 ];
 

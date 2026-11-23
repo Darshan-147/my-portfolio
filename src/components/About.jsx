@@ -23,22 +23,26 @@ const About = () => {
         />
       </motion.div>
 
-      <div className="flex flex-wrap justify-center items-center">
+      <div className="flex flex-wrap justify-evenly items-center">
         <motion.div
           initial={{ x: -100, opacity: 0 }}
           whileInView={{ x: 0, opacity: 1 }}
           transition={{ duration: 1 }}
           viewport={{ once: true }}
-          className="w-64 lg:w-1/4 lg:p-8"
+          className="w-72 lg:w-1/3 lg:p-8"
         >
           <div className="flex items-center justify-center">
-            <img
-              className="rounded-2xl"
-              src={aboutPic}
-              alt="Darshan Soni - Full Stack Developer"
-              loading="lazy"
-              decoding="async"
-            />
+            <div className="neon-profile-frame aspect-square w-full">
+              <div className="h-full w-full overflow-hidden rounded-full bg-neutral-900">
+                <img
+                  className="h-full w-full object-cover"
+                  src={aboutPic}
+                  alt="Darshan Soni - Full Stack Developer"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+            </div>
           </div>
         </motion.div>
 

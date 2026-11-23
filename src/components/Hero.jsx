@@ -1,5 +1,5 @@
 import { HERO_CONTENT } from "../constants";
-import profilePic from "../assets/images/profile-pic.jpg";
+import profilePic from "../assets/images/profile_pic.jpeg";
 import { motion } from "framer-motion";
 
 const animation1 = (delay) => ({
@@ -30,7 +30,7 @@ const Hero = () => {
               viewport={{ once: true }}
               className="bg-gradient-to-r from-pink-300 via-slate-500 to-purple-500 bg-clip-text text-4xl tracking-tight text-transparent"
             >
-              Full Stack Developer
+              AI powered Full Stack Developer
             </motion.h2>
 
             <motion.p
@@ -44,7 +44,7 @@ const Hero = () => {
             </motion.p>
           </div>
         </div>
-        <div className="flex items-center w-64 lg:w-1/4 lg:ml-32 lg:p-4">
+        <div className="flex items-center w-64 lg:w-1/3 lg:ml-32 lg:p-4">
           <motion.div
             initial={{ x: 100, opacity: 0 }}
             whileInView={{
@@ -53,14 +53,17 @@ const Hero = () => {
               transition: { duration: 1, delay: 1.2 },
             }}
             viewport={{ once: true }}
+            className="neon-profile-frame h-80 w-80"
           >
-            <img
-              src={profilePic}
-              alt="Darshan Soni - Full Stack Developer"
-              decoding="async"
-              loading="lazy"
-              className="rounded-2xl"
-            />
+            <div className="h-full w-full overflow-hidden rounded-full bg-neutral-900">
+              <img
+                src={profilePic}
+                alt="Darshan Soni - Full Stack Developer"
+                decoding="async"
+                loading="lazy"
+                className="h-full w-full scale-150 object-cover object-center"
+              />
+            </div>
           </motion.div>
         </div>
       </div>
