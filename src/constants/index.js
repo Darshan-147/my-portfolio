@@ -1,8 +1,8 @@
 // Project images
 import leadForge from "../assets/images/projects/LeadForge.png";
 import scheduleX from "../assets/images/projects/scheduleX.png";
-import myPortfolio from "../assets/images/projects/myPortfolio.png";
-import UberClone from "../assets/images/projects/UberClone.png";
+import myPortfolio from "../assets/images/projects/my-portfolio.png";
+import CA_Portfolio from "../assets/images/projects/CA-portfolio.png";
 
 // Achievement images
 import hackathonImage from "../assets/images/achievements/hackathon.jpeg";
@@ -12,9 +12,10 @@ import topWebDevVoiceImage from "../assets/images/achievements/top_web_dev_voice
 // Testimonial images
 import vijayShahImage from "../assets/images/testimonials/Vijay_Shah.png";
 
-export const HERO_CONTENT = `I am a passionate full stack developer with a knack for crafting robust and scalable web applications. I have honed my skills in front-end technologies like React, Vue, HTML and CSS as well as back-end technologies like Node.js, MySQL and MongoDB. My goal is to leverage my expertise to create innovative solutions that drive business growth and deliver exceptional user experiences.`;
+export const HERO_CONTENT = `I'm a Full-Stack Software Engineer who enjoys turning complex problems into practical, scalable software. I build modern web applications using technologies like React, Next.js, Vue, TypeScript, and Python, with experience across backend development, databases, and cloud integrations. I'm particularly interested in building intelligent applications by combining solid software engineering principles with AI.`;
 
-export const ABOUT_TEXT = `I am Darshan Soni, a dedicated and versatile full stack developer with a passion for creating efficient and user-friendly web applications. I have worked with a variety of technologies, including React, Vue, Node.js, MySQL, and MongoDB. My journey in web development began with a deep curiosity for how things work, and it has evolved into a career where I continuously strive to learn and adapt to new challenges. Outside of coding, I enjoy playing keyboard, going out on solo chai dates and yeah, chess is my favourite.`;
+export const ABOUT_TEXT = `I'm Darshan Soni, a software engineer driven by curiosity and a constant desire to build better things. I enjoy working across the stack, understanding how systems work under the hood, and turning ideas into reliable, user-focused applications.
+Beyond development, I'm someone who enjoys learning new technologies, experimenting with ideas, and solving problems. When I'm away from my screen, you'll probably find me playing the keyboard, exploring a new chai spot on a solo date, or playing chess.`;
 
 export const TECHNOLOGIES = [
   {
@@ -71,6 +72,60 @@ export const TECHNOLOGIES = [
     textClass: "text-green-500",
     hoverBorderClass: "hover:border-green-300 dark:hover:border-green-300",
   },
+  {
+    id: "nextjs",
+    name: "NextJS",
+    textClass: "text-neutral-900 dark:text-white",
+    hoverBorderClass: "hover:border-neutral-700 dark:hover:border-neutral-300",
+  },
+  {
+    id: "fastapi",
+    name: "FastAPI",
+    textClass: "text-teal-500",
+    hoverBorderClass: "hover:border-teal-300 dark:hover:border-teal-300",
+  },
+  {
+    id: "supabase",
+    name: "Supabase",
+    textClass: "text-emerald-500",
+    hoverBorderClass: "hover:border-emerald-300 dark:hover:border-emerald-300",
+  },
+  {
+    id: "postgres",
+    name: "Postgres",
+    textClass: "text-sky-600 dark:text-sky-400",
+    hoverBorderClass: "hover:border-sky-400 dark:hover:border-sky-300",
+  },
+  {
+    id: "aws",
+    name: "AWS",
+    textClass: "text-amber-500",
+    hoverBorderClass: "hover:border-amber-300 dark:hover:border-amber-300",
+  },
+  {
+    id: "docker",
+    name: "Docker",
+    textClass: "text-blue-500",
+    hoverBorderClass: "hover:border-blue-300 dark:hover:border-blue-300",
+  },
+  {
+    id: "claude-mcp",
+    name: "Claude Code & MCP",
+    textClass: "text-orange-400",
+    hoverBorderClass: "hover:border-orange-300 dark:hover:border-orange-300",
+  },
+  {
+    id: "codex",
+    name: "Codex",
+    textClass: "text-neutral-800 dark:text-neutral-100",
+    hoverBorderClass: "hover:border-neutral-500 dark:hover:border-neutral-300",
+  },
+  {
+    id: "antigravity",
+    name: "Antigravity",
+    textClass: "text-indigo-500 dark:text-indigo-400",
+    hoverBorderClass: "hover:border-indigo-400 dark:hover:border-indigo-300",
+  },
 ];
 
 export const EXPERIENCES = [
@@ -107,10 +162,10 @@ export const EXPERIENCES = [
 
 export const PROJECTS = [
   {
-    title: "LeadForge — B2B Lead Generation & Research Platform",
+    title: "LeadForge — AI embedded B2B Lead Generation Platform",
     image: leadForge,
     description:
-      "Built and deployed an end-to-end B2B lead generation platform using DDGS, HTTPX, and Beautiful Soup to discover companies and extract contact details. Implemented heuristic lead scoring and email validation through syntax checks, DNS MX lookups, and Hunter.io. Secured Supabase Auth with JWT verification and PostgreSQL RLS, and built lead management, filtering, analytics, CSV APIs, and per-user rate limiting. Integrated AWS S3 with IAM least-privilege permissions, server-side encryption, and five-minute presigned download URLs.",
+      "Developed an intelligent lead-scoring and validation system with a Gemini-powered AI assistant that automates company discovery, website scanning, and contact information extraction. Implemented secure authentication, user-level data isolation using Supabase RLS, and private CSV exports through AWS S3 with expiring download links.",
     technologies: [
       "Next.js",
       "React",
@@ -132,13 +187,21 @@ export const PROJECTS = [
     ],
     url: "https://leadforge-pearl.vercel.app/",
   },
+  // {
+  //   title: "Uber Clone",
+  //   image: UberClone,
+  //   description:
+  //     "A clone of the Uber app that allows users to book rides, track their location, and make payments and lets drivers accept or reject the rides created by the user. This project is under development and more features may be added in the future. Stay tuned!",
+  //   technologies: ["ORS Maps API", "MongoDB", "Express", "React", "NodeJS"],
+  //   url: "https://github.com/Darshan-147/uber-clone",
+  // },
   {
-    title: "Uber Clone",
-    image: UberClone,
+    title: "Chartered Accountant's Portfolio Website",
+    image: CA_Portfolio,
     description:
-      "A clone of the Uber app that allows users to book rides, track their location, and make payments and lets drivers accept or reject the rides created by the user. This project is under development and more features may be added in the future. Stay tuned!",
-    technologies: ["ORS Maps API", "MongoDB", "Express", "React", "NodeJS"],
-    url: "https://github.com/Darshan-147/uber-clone",
+      "Developed and deployed a responsive website having ~99% Lighthouse score showcasing professional services, profile details, and client contact options. Integrated EmailJS-powered contact functionality with reusable MERN components for a clean, user-friendly experience.",
+    technologies: ["MongoDB", "Express", "ReactJS", "NodeJS", "EmailJS"],
+    url: "https://ca-narendra-soni-website.vercel.app",
   },
   {
     title: "ScheduleX - CPU Algo Scheduler",

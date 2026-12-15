@@ -18,7 +18,7 @@ const Hero = () => {
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true }}
-              className="pb-16 text-6xl font-extralight tracking-tight lg:mt-16 lg:text-7xl"
+              className="pb-10 text-6xl font-extralight tracking-tight lg:mt-16 lg:text-7xl"
             >
               Darshan Soni
             </motion.h1>
@@ -30,7 +30,7 @@ const Hero = () => {
               viewport={{ once: true }}
               className="bg-gradient-to-r from-pink-300 via-slate-500 to-purple-500 bg-clip-text text-4xl tracking-tight text-transparent"
             >
-              AI powered Full Stack Developer
+              Building software that solves real problems
             </motion.h2>
 
             <motion.p
