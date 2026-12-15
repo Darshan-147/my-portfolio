@@ -1,6 +1,7 @@
 import aboutPic from "../assets/images/about.jpg";
 import { ABOUT_TEXT } from "../constants";
 import { motion } from "framer-motion";
+import Tilt3D from "./Tilt3D";
 
 const About = () => {
   return (
@@ -32,17 +33,22 @@ const About = () => {
           className="w-72 lg:w-1/3 lg:p-8"
         >
           <div className="flex items-center justify-center">
-            <div className="neon-profile-frame aspect-square w-full">
+            <Tilt3D
+              wrapperClassName="w-full"
+              className="neon-profile-frame aspect-square w-full"
+            >
               <div className="h-full w-full overflow-hidden rounded-full bg-neutral-900">
                 <img
                   className="h-full w-full object-cover"
                   src={aboutPic}
-                  alt="Darshan Soni - Full Stack Developer"
+                  alt="Darshan Soni — Software Engineer and Full Stack Developer"
+                  width={400}
+                  height={400}
                   loading="lazy"
                   decoding="async"
                 />
               </div>
-            </div>
+            </Tilt3D>
           </div>
         </motion.div>
 

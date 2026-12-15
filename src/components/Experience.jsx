@@ -35,7 +35,7 @@ const Experience = () => {
               className="w-full lg:w-1/4"
             >
               <p className="mb-2 text-md text-neutral-600 dark:text-neutral-400">
-                {experience.year}
+                <time>{experience.year}</time>
               </p>
               <p className="mb-2 text-md text-neutral-500 dark:text-neutral-500">
                 ({calculateDuration(experience.year)})
@@ -48,7 +48,7 @@ const Experience = () => {
               viewport={{ once: true }}
               className="w-full max-w-xl lg:w-3/4"
             >
-              <h6 className="mb-2 font-semibold">
+              <h3 className="mb-2 font-semibold">
                 {experience.role} -{" "}
                 <a
                   href={experience.url}
@@ -58,7 +58,7 @@ const Experience = () => {
                 >
                   {experience.company}
                 </a>
-              </h6>
+              </h3>
               <ul className="mb-4 list-disc space-y-2 pl-5 text-neutral-600 dark:text-neutral-400">
                 {experience.description.map((point, pointIndex) => (
                   <li key={pointIndex} className="text-justify">

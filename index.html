@@ -1,46 +1,425 @@
 <!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description"
-    content="Darshan Soni - Full Stack Developer. Explore my portfolio showcasing web development projects, skills in React, Node.js, and modern technologies." />
-  <meta name="keywords" content="Full Stack Developer, React Developer, Web Developer, Portfolio, Software Engineer" />
-  <meta name="author" content="Darshan Soni" />
-  <meta name="theme-color" content="#ffffff" />
+    <title>Darshan Soni | AI-Powered Full Stack Developer &amp; Software Engineer</title>
+    <meta
+      name="title"
+      content="Darshan Soni | AI-Powered Full Stack Developer &amp; Software Engineer"
+    />
+    <meta
+      name="description"
+      content="Official portfolio of Darshan Soni, AI-Powered Full Stack Developer &amp; Software Engineer specializing in React, Vue, Next.js, Node.js, Python &amp; FastAPI."
+    />
+    <meta
+      name="keywords"
+      content="Darshan Soni, Darshan Soni portfolio, Darshan Soni developer, Darshan Soni software engineer, Darshan Soni Full Stack Developer, Darshan Soni V2Solutions, Darshan-147, darshansoni26, LeadForge, React Developer, Vue Developer, Next.js Developer, FastAPI Developer"
+    />
+    <meta name="author" content="Darshan Soni" />
+    <meta name="creator" content="Darshan Soni" />
+    <meta name="publisher" content="Darshan Soni" />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <meta
+      name="googlebot"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
 
-  <!-- Open Graph / Facebook -->
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://portfolio-of-darshansoni.vercel.app/" />
-  <meta property="og:title" content="Darshan Soni - Full Stack Developer" />
-  <meta property="og:description"
-    content="Full Stack Developer portfolio showcasing modern web development projects and skills." />
-  <meta property="og:image" content="/og-image.jpg" />
-  <meta property="og:image:alt" content="Darshan Soni Portfolio" />
+    <!-- Canonical & Identity Links -->
+    <link rel="canonical" href="https://portfolio-of-darshansoni.vercel.app/" />
+    <link rel="me" href="https://www.linkedin.com/in/darshansoni26/" />
+    <link rel="me" href="https://github.com/Darshan-147" />
+    <link rel="me" href="mailto:darshaninnovates@gmail.com" />
 
-  <!-- Twitter -->
-  <meta property="twitter:card" content="summary_large_image" />
+    <!-- Open Graph / Facebook / LinkedIn -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Darshan Soni" />
+    <meta property="og:locale" content="en_US" />
+    <meta
+      property="og:url"
+      content="https://portfolio-of-darshansoni.vercel.app/"
+    />
+    <meta
+      property="og:title"
+      content="Darshan Soni — AI-Powered Full Stack Developer &amp; Software Engineer"
+    />
+    <meta
+      property="og:description"
+      content="Official portfolio of Darshan Soni, AI-Powered Full Stack Developer &amp; Software Engineer specializing in React, Vue, Next.js, Node.js, Python &amp; FastAPI."
+    />
+    <meta
+      property="og:image"
+      content="https://portfolio-of-darshansoni.vercel.app/og-image.jpg"
+    />
+    <meta
+      property="og:image:secure_url"
+      content="https://portfolio-of-darshansoni.vercel.app/og-image.jpg"
+    />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Darshan Soni - AI-Powered Full Stack Developer Portfolio"
+    />
 
-  <!-- Canonical URL -->
-  <link rel="canonical" href="https://portfolio-of-darshansoni.vercel.app/" />
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:url"
+      content="https://portfolio-of-darshansoni.vercel.app/"
+    />
+    <meta
+      name="twitter:title"
+      content="Darshan Soni — AI-Powered Full Stack Developer &amp; Software Engineer"
+    />
+    <meta
+      name="twitter:description"
+      content="Official portfolio of Darshan Soni — Full Stack Developer specializing in React, Vue, Next.js, Node.js, Python &amp; FastAPI. Explore projects, experience &amp; resume."
+    />
+    <meta
+      name="twitter:image"
+      content="https://portfolio-of-darshansoni.vercel.app/og-image.jpg"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="Darshan Soni - AI-Powered Full Stack Developer Portfolio"
+    />
 
-  <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <!-- Favicons & Web App Manifest -->
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
 
-  <!-- Preconnect to external resources for performance -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <!-- Preconnect to external resources for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-  <!-- Preload critical resources -->
-  <link rel="preload" as="image" href="/images/profile-pic.jpg" />
+    <!-- Preload critical LCP hero image -->
+    <link rel="preload" as="image" href="/images/profile-pic.jpg" fetchpriority="high" />
 
-  <title>Darshan Soni - Full Stack Developer</title>
-</head>
+    <!-- Structured Data (JSON-LD) for Search Engines & Knowledge Graph -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://portfolio-of-darshansoni.vercel.app/#website",
+            "url": "https://portfolio-of-darshansoni.vercel.app/",
+            "name": "Darshan Soni — Full Stack Developer Portfolio",
+            "alternateName": ["Darshan Soni", "Darshan Soni Portfolio"],
+            "description": "Official portfolio website of Darshan Soni, AI-Powered Full Stack Developer and Software Engineer.",
+            "inLanguage": "en",
+            "publisher": {
+              "@id": "https://portfolio-of-darshansoni.vercel.app/#person"
+            }
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://portfolio-of-darshansoni.vercel.app/#profilepage",
+            "url": "https://portfolio-of-darshansoni.vercel.app/",
+            "name": "Darshan Soni | AI-Powered Full Stack Developer & Software Engineer",
+            "dateCreated": "2024-01-01",
+            "dateModified": "2026-12-15",
+            "inLanguage": "en",
+            "isPartOf": {
+              "@id": "https://portfolio-of-darshansoni.vercel.app/#website"
+            },
+            "mainEntity": {
+              "@id": "https://portfolio-of-darshansoni.vercel.app/#person"
+            }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://portfolio-of-darshansoni.vercel.app/#person",
+            "name": "Darshan Soni",
+            "givenName": "Darshan",
+            "familyName": "Soni",
+            "alternateName": ["Darshan", "Darshan-147", "darshansoni26"],
+            "url": "https://portfolio-of-darshansoni.vercel.app/",
+            "image": {
+              "@type": "ImageObject",
+              "url": "https://portfolio-of-darshansoni.vercel.app/images/profile-pic.jpg",
+              "width": 516,
+              "height": 511,
+              "caption": "Darshan Soni - Full Stack Developer"
+            },
+            "jobTitle": "Full Stack Developer & Software Engineer",
+            "description": "Darshan Soni is an AI-powered Full Stack Developer and Associate Software Engineer experienced in React, Vue, Next.js, TypeScript, Node.js, Python, FastAPI, MongoDB, and PostgreSQL.",
+            "email": "mailto:darshaninnovates@gmail.com",
+            "telephone": "+91-81607-46102",
+            "sameAs": [
+              "https://www.linkedin.com/in/darshansoni26/",
+              "https://github.com/Darshan-147",
+              "https://leadforge-pearl.vercel.app/"
+            ],
+            "knowsAbout": [
+              "Full Stack Web Development",
+              "React",
+              "Vue.js",
+              "Next.js",
+              "TypeScript",
+              "JavaScript",
+              "Node.js",
+              "Express.js",
+              "Python",
+              "FastAPI",
+              "MongoDB",
+              "PostgreSQL",
+              "Supabase",
+              "MySQL",
+              "Tailwind CSS",
+              "AWS S3",
+              "Generative AI"
+            ],
+            "award": [
+              "Top 5 out of 125 teams in Ingenious Hackathon 6.0 (March 2025)",
+              "Recognized as Top Web Development Voice on LinkedIn (2x)",
+              "1st Runner-Up - YMCA Chess Championship (2023)",
+              "Merit-Cum-Means UG Scholar (2x)"
+            ],
+            "mainEntityOfPage": {
+              "@id": "https://portfolio-of-darshansoni.vercel.app/#profilepage"
+            }
+          },
+          {
+            "@type": "ItemList",
+            "@id": "https://portfolio-of-darshansoni.vercel.app/#projects",
+            "name": "Projects by Darshan Soni",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "LeadForge — B2B Lead Generation & Research Platform",
+                  "url": "https://leadforge-pearl.vercel.app/",
+                  "applicationCategory": "BusinessApplication",
+                  "operatingSystem": "Web",
+                  "author": {
+                    "@id": "https://portfolio-of-darshansoni.vercel.app/#person"
+                  },
+                  "description": "End-to-end B2B lead generation and research platform built by Darshan Soni using Next.js, React, TypeScript, FastAPI, Supabase PostgreSQL with RLS, and AWS S3."
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@type": "SoftwareSourceCode",
+                  "name": "Uber Clone",
+                  "url": "https://github.com/Darshan-147/uber-clone",
+                  "codeRepository": "https://github.com/Darshan-147/uber-clone",
+                  "programmingLanguage": ["JavaScript", "React", "Node.js"],
+                  "author": {
+                    "@id": "https://portfolio-of-darshansoni.vercel.app/#person"
+                  },
+                  "description": "Ride-booking full stack web application built with MongoDB, Express, React, Node.js, and ORS Maps API."
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "item": {
+                  "@type": "SoftwareSourceCode",
+                  "name": "ScheduleX - CPU Algo Scheduler",
+                  "url": "https://github.com/Darshan-147/ScheduleX-OS-Project",
+                  "codeRepository": "https://github.com/Darshan-147/ScheduleX-OS-Project",
+                  "programmingLanguage": ["HTML", "CSS", "JavaScript"],
+                  "author": {
+                    "@id": "https://portfolio-of-darshansoni.vercel.app/#person"
+                  },
+                  "description": "Interactive simulator implementing four CPU scheduling algorithms."
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "item": {
+                  "@type": "WebSite",
+                  "name": "Darshan's Portfolio",
+                  "url": "https://portfolio-of-darshansoni.vercel.app/",
+                  "author": {
+                    "@id": "https://portfolio-of-darshansoni.vercel.app/#person"
+                  },
+                  "description": "Personal portfolio website of Darshan Soni built with React and Tailwind CSS."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
 
-<body>
-  <div id="root"></div>
-  <script type="module" src="/src/main.jsx"></script>
-</body>
+  <body>
+    <div id="root">
+      <!-- Semantic pre-hydration shell for crawlers, AI search engines, and instant first paint -->
+      <style>
+        .seo-shell {
+          max-width: 1100px;
+          margin: 0 auto;
+          padding: 2rem 1.5rem 4rem;
+          font-family: Inter, system-ui, -apple-system, sans-serif;
+          line-height: 1.65;
+          color: #171717;
+          background: #ffffff;
+        }
+        @media (prefers-color-scheme: dark) {
+          body {
+            background: #000000;
+          }
+          .seo-shell {
+            color: #d4d4d4;
+            background: #000000;
+          }
+          .seo-shell a {
+            color: #c084fc;
+          }
+        }
+        .seo-shell h1 {
+          font-size: 2.75rem;
+          font-weight: 300;
+          margin: 0 0 0.5rem;
+        }
+        .seo-shell h2 {
+          font-size: 1.75rem;
+          margin: 2.25rem 0 0.75rem;
+        }
+        .seo-shell h3 {
+          font-size: 1.15rem;
+          margin: 1.25rem 0 0.25rem;
+        }
+        .seo-shell nav a {
+          margin-right: 1rem;
+        }
+      </style>
+      <div class="seo-shell">
+        <header>
+          <nav aria-label="Primary navigation">
+            <a href="#about">About</a>
+            <a href="#tech">Technologies</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#achievements">Achievements</a>
+            <a href="#testimonials">Testimonials</a>
+            <a href="#contact">Contact</a>
+            <a href="/Resume.pdf">Download CV</a>
+            <a href="https://www.linkedin.com/in/darshansoni26/" rel="me noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/Darshan-147" rel="me noopener noreferrer">GitHub</a>
+          </nav>
+        </header>
+        <main>
+          <section id="hero">
+            <h1>Darshan Soni</h1>
+            <p><strong>AI powered Full Stack Developer</strong></p>
+            <img
+              src="/images/profile-pic.jpg"
+              alt="Darshan Soni - Full Stack Developer"
+              width="320"
+              height="320"
+            />
+            <p>
+              I am a passionate full stack developer with a knack for crafting robust and scalable
+              web applications. I have honed my skills in front-end technologies like React, Vue,
+              HTML and CSS as well as back-end technologies like Node.js, MySQL and MongoDB. My
+              goal is to leverage my expertise to create innovative solutions that drive business
+              growth and deliver exceptional user experiences.
+            </p>
+          </section>
 
+          <section id="about">
+            <h2>About Me</h2>
+            <p>
+              I am Darshan Soni, a dedicated and versatile full stack developer with a passion for
+              creating efficient and user-friendly web applications. I have worked with React, Vue,
+              Node.js, MySQL, and MongoDB. Outside of coding, I enjoy playing keyboard, solo chai
+              dates, and chess.
+            </p>
+          </section>
+
+          <section id="tech">
+            <h2>Technologies</h2>
+            <p>HTML, CSS, MongoDB, Express, React, Node.js, Git, Python, Vue.js, TypeScript, Next.js, FastAPI, Tailwind CSS, PostgreSQL, Supabase, AWS S3.</p>
+          </section>
+
+          <section id="experience">
+            <h2>Experience</h2>
+            <article>
+              <h3>Associate Software Engineer — <a href="https://www.v2solutions.com/" rel="noopener noreferrer">V2Solutions</a> (April 2025 ~ August 2026)</h3>
+              <ul>
+                <li>Worked as a frontend developer on Vue for America's No. 3 retail mortgage company, improving frontend performance by ~20% and reducing UI defects by ~30%.</li>
+                <li>Worked on building an AI Powered Error Monitoring platform using PATs and API tokens for SCM error scans, ticket creation, and pull request management.</li>
+              </ul>
+            </article>
+            <article>
+              <h3>Frontend Web Developer Intern — <a href="https://www.droptechnolab.com" rel="noopener noreferrer">Drop Techno Lab</a> (May 2024 ~ July 2024)</h3>
+              <ul>
+                <li>Designed and developed 7+ responsive website sections using HTML, CSS, Bootstrap, JavaScript, and jQuery.</li>
+              </ul>
+            </article>
+          </section>
+
+          <section id="projects">
+            <h2>Projects</h2>
+            <article>
+              <h3><a href="https://leadforge-pearl.vercel.app/" rel="noopener noreferrer">LeadForge — B2B Lead Generation &amp; Research Platform</a></h3>
+              <p>End-to-end B2B lead generation platform built with Next.js, React, TypeScript, Tailwind CSS, FastAPI, Supabase PostgreSQL (RLS), Hunter.io API, and AWS S3.</p>
+            </article>
+            <article>
+              <h3><a href="https://github.com/Darshan-147/uber-clone" rel="noopener noreferrer">Uber Clone</a></h3>
+              <p>Ride-booking application built with MongoDB, Express, React, Node.js, and ORS Maps API.</p>
+            </article>
+            <article>
+              <h3><a href="https://github.com/Darshan-147/ScheduleX-OS-Project" rel="noopener noreferrer">ScheduleX - CPU Algo Scheduler</a></h3>
+              <p>Interactive CPU scheduling algorithms simulator built with HTML, CSS, and JavaScript.</p>
+            </article>
+            <article>
+              <h3><a href="https://portfolio-of-darshansoni.vercel.app/" rel="noopener noreferrer">Darshan's Portfolio</a></h3>
+              <p>Personal portfolio website of Darshan Soni built with React and Tailwind CSS.</p>
+            </article>
+          </section>
+
+          <section id="achievements">
+            <h2>Achievements</h2>
+            <ul>
+              <li>Top 5 / 125 teams in Ingenious Hackathon 6.0 (March 2025)</li>
+              <li>1st Runner-Up – YMCA Chess Championship (2023)</li>
+              <li>Recognized as the "Top Web Development Voice" on LinkedIn (2x — August 2024, November 2024)</li>
+              <li>Merit-Cum-Means UG Scholar (2x, 2022)</li>
+            </ul>
+          </section>
+
+          <section id="testimonials">
+            <h2>Testimonials</h2>
+            <blockquote>
+              <p>
+                "Darshan joined V2Solutions straight out of college... What stood out to me first
+                was his curiosity... He is also diligent... I recommend Darshan without hesitation."
+              </p>
+              <footer>— Vijay Shah, CEO, V2Solutions</footer>
+            </blockquote>
+          </section>
+
+          <section id="contact">
+            <h2>Contact Darshan Soni</h2>
+            <p>Email: <a href="mailto:darshaninnovates@gmail.com">darshaninnovates@gmail.com</a></p>
+            <p>Phone: <a href="tel:+918160746102">+91 81607 46102</a></p>
+          </section>
+        </main>
+        <footer>
+          <p>Made with 💖 by Darshan Soni</p>
+        </footer>
+      </div>
+    </div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>

@@ -1,10 +1,10 @@
 import { lazy, Suspense } from "react";
 import { ThemeProvider } from "./context/ThemeContext";
 import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
 import BackToTop from "./components/BackToTop";
 
-// Lazy load components for better performance
-const Hero = lazy(() => import("./components/Hero"));
+// Lazy load below-the-fold sections for better initial load & LCP
 const About = lazy(() => import("./components/About"));
 const Technologies = lazy(() => import("./components/Technologies"));
 const Experience = lazy(() => import("./components/Experience"));
@@ -21,14 +21,8 @@ const App = () => {
         <div className="fixed top-0 -z-10 h-full w-full">
           <div className="absolute inset-0 -z-10 h-full w-full items-center px-5 py-24 [background:radial-gradient(125%_125%_at_50%_10%,#ffffff_40%,#e0e7ff_80%)] dark:[background:radial-gradient(125%_125%_at_50%_10%,#000_40%,#63f_80%)]"></div>
         </div>
-        <div className="container mx-auto px-8 mt-32">
-          <Suspense
-            fallback={
-              <div className="h-96 animate-pulse bg-neutral-200 dark:bg-neutral-800 rounded-lg" />
-            }
-          >
-            <Hero />
-          </Suspense>
+        <main className="container mx-auto px-8 mt-32">
+          <Hero />
 
           <Suspense
             fallback={
@@ -85,11 +79,10 @@ const App = () => {
           >
             <Contact />
           </Suspense>
-
-          <div className="text-center mt-16 mb-12 italic">
-            Made with 💖 by Darshan
-          </div>
-        </div>
+        </main>
+        <footer className="container mx-auto px-8 text-center mt-16 mb-12 italic">
+          <p>Made with 💖 by Darshan Soni</p>
+        </footer>
         <BackToTop />
       </div>
     </ThemeProvider>

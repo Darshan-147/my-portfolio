@@ -1,6 +1,6 @@
 import { HERO_CONTENT } from "../constants";
-import profilePic from "../assets/images/profile_pic.jpeg";
 import { motion } from "framer-motion";
+import Tilt3D from "./Tilt3D";
 
 const animation1 = (delay) => ({
   hidden: { x: -100, opacity: 0 },
@@ -53,17 +53,21 @@ const Hero = () => {
               transition: { duration: 1, delay: 1.2 },
             }}
             viewport={{ once: true }}
-            className="neon-profile-frame h-80 w-80"
           >
-            <div className="h-full w-full overflow-hidden rounded-full bg-neutral-900">
-              <img
-                src={profilePic}
-                alt="Darshan Soni - Full Stack Developer"
-                decoding="async"
-                loading="lazy"
-                className="h-full w-full scale-150 object-cover object-center"
-              />
-            </div>
+            <Tilt3D className="neon-profile-frame h-80 w-80">
+              <div className="h-full w-full overflow-hidden rounded-full bg-neutral-900">
+                <img
+                  src="/images/profile-pic.jpg"
+                  alt="Darshan Soni - Full Stack Developer"
+                  width={320}
+                  height={320}
+                  decoding="async"
+                  loading="eager"
+                  fetchPriority="high"
+                  className="h-full w-full scale-150 object-cover object-center"
+                />
+              </div>
+            </Tilt3D>
           </motion.div>
         </div>
       </div>

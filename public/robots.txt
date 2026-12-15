@@ -2,10 +2,21 @@
 User-agent: *
 Allow: /
 Disallow: /admin/
-Disallow: /*.json$
 
-# Sitemap
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
 Sitemap: https://portfolio-of-darshansoni.vercel.app/sitemap.xml
-
-# Performance hints
-Crawl-delay: 1
+Host: https://portfolio-of-darshansoni.vercel.app

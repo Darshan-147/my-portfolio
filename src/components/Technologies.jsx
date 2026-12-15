@@ -42,7 +42,7 @@ const Technologies = () => {
   const [hoveredTech, setHoveredTech] = useState(null);
 
   return (
-    <section id="tech" className="border-b-2 border-neutral-500 pb-10">
+    <section id="tech" className="border-b-2 border-neutral-500 pb-32">
       {/* Heading */}
       <motion.div
         initial={{ y: -100, opacity: 0 }}

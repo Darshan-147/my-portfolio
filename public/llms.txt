@@ -1,0 +1,24 @@
+# Darshan Soni
+
+> Official portfolio of Darshan Soni — AI-Powered Full Stack Developer & Software Engineer.
+
+- Website: https://portfolio-of-darshansoni.vercel.app/
+- Resume (PDF): https://portfolio-of-darshansoni.vercel.app/Resume.pdf
+- LinkedIn: https://www.linkedin.com/in/darshansoni26/
+- GitHub: https://github.com/Darshan-147
+- Email: darshaninnovates@gmail.com
+
+## Experience
+- **Associate Software Engineer at V2Solutions** (April 2025 – August 2026): Frontend development in Vue for a major US retail mortgage platform (~20% performance improvement, ~30% UI defect reduction) and building an AI-Powered Error Monitoring platform with SCM token/PAT integration, automated scans, ticketing, and PR workflows (Vue, TypeScript, GenAI, React, JavaScript, FastAPI).
+- **Frontend Web Developer Intern at Drop Techno Lab** (May 2024 – July 2024): Built 7+ responsive sections with HTML, CSS, Bootstrap, JavaScript, and jQuery.
+
+## Featured Projects
+- **LeadForge** (https://leadforge-pearl.vercel.app/): End-to-end B2B lead generation & research platform built with Next.js, React, TypeScript, Tailwind CSS, FastAPI, Supabase PostgreSQL (RLS), Hunter.io API, and AWS S3.
+- **Uber Clone** (https://github.com/Darshan-147/uber-clone): Ride-booking web app built with MongoDB, Express, React, Node.js, and ORS Maps API.
+- **ScheduleX - CPU Algo Scheduler** (https://github.com/Darshan-147/ScheduleX-OS-Project): CPU scheduling algorithms simulator built with HTML, CSS, and JavaScript.
+
+## Achievements & Recognition
+- Top 5 out of 125 teams in Ingenious Hackathon 6.0 (March 2025)
+- Recognized as "Top Web Development Voice" on LinkedIn (2x — August 2024, November 2024)
+- 1st Runner-Up – YMCA Chess Championship (2023)
+- Merit-Cum-Means UG Scholar (2x, 2022)

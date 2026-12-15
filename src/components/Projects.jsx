@@ -77,80 +77,66 @@ const Projects = () => {
         ))}
       </motion.div>
 
-      {/* Projects List */}
-      <AnimatePresence>
+      {/* Projects Grid */}
+      <AnimatePresence mode="wait">
         {filteredProjects.length > 0 ? (
           <motion.div
+            key={selectedTech || "all"}
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
+            transition={{ duration: 0.3 }}
+            className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 max-w-6xl mx-auto px-4 pb-12"
           >
             {filteredProjects.map((project, index) => (
-              <article
+              <motion.a
                 key={`${project.title}-${index}`}
-                className="mb-8 flex flex-wrap lg:justify-center gap-4 p-4 rounded-lg transition"
+                href={project.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                initial={{ y: 30, opacity: 0 }}
+                whileInView={{ y: 0, opacity: 1 }}
+                transition={{ duration: 0.5, delay: index * 0.1 }}
+                viewport={{ once: true }}
+                className="group flex flex-col bg-black text-white rounded-xl overflow-hidden border border-neutral-800 hover:border-purple-500/60 shadow-lg hover:shadow-purple-500/10 transition-all duration-300"
+                aria-label={`Visit ${project.title} project`}
               >
-                <motion.div
-                  initial={{ y: -100, opacity: 0 }}
-                  whileInView={{ y: 0, opacity: 1 }}
-                  transition={{ duration: 1 }}
-                  viewport={{ once: true }}
-                  className="flex justify-center items-center w-full lg:w-1/4"
-                >
-                  <motion.a
-                    initial={{ y: 20, opacity: 0 }}
-                    whileInView={{ y: 0, opacity: 1 }}
-                    transition={{ duration: 0.5, delay: index * 0.1 }}
-                    viewport={{ once: true }}
-                    href={project.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="hover:scale-105 transition-transform"
-                    aria-label={`Visit ${project.title} project`}
-                  >
-                    <img
-                      src={project.image}
-                      alt={`${project.title} project screenshot`}
-                      className="mb-6 rounded w-[150px] h-[120px] object-cover shadow-lg"
-                      loading="lazy"
-                      decoding="async"
-                    />
-                  </motion.a>
-                </motion.div>
-                <motion.div
-                  initial={{ x: 100, opacity: 0 }}
-                  whileInView={{ x: 0, opacity: 1 }}
-                  transition={{ duration: 1 }}
-                  viewport={{ once: true }}
-                  className="w-full max-w-xl lg:w-3/4"
-                >
-                  <a
-                    href={project.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="mb-2 text-xl font-semibold block hover:text-purple-400 transition"
-                  >
-                    {project.title}
-                  </a>
-                  <p className="mb-4 text-neutral-600 dark:text-neutral-400 leading-relaxed text-justify">
-                    {project.description}
-                  </p>
-                  <div className="flex flex-wrap gap-2">
+                {/* 50% Image */}
+                <div className="w-full h-56 sm:h-64 overflow-hidden bg-neutral-950">
+                  <img
+                    src={project.image}
+                    alt={`${project.title} — project by Darshan Soni`}
+                    width={640}
+                    height={360}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+
+                {/* 50% Content: Name, Description, Technologies */}
+                <div className="flex-1 p-6 flex flex-col justify-between bg-black">
+                  <div>
+                    <h3 className="text-xl font-semibold text-white group-hover:text-purple-400 transition-colors mb-2">
+                      {project.title}
+                    </h3>
+                    <p className="text-sm text-neutral-400 leading-relaxed line-clamp-4 mb-4">
+                      {project.description}
+                    </p>
+                  </div>
+
+                  <div className="flex flex-wrap gap-2 mt-auto pt-2">
                     {project.technologies.map((tech, techIndex) => (
-                      <motion.button
+                      <span
                         key={techIndex}
-                        onClick={() => setSelectedTech(tech)}
-                        whileHover={{ scale: 1.05 }}
-                        whileTap={{ scale: 0.95 }}
-                        className="mr-2 mt-4 rounded bg-neutral-800 dark:bg-neutral-900 px-3 py-1 text-sm font-medium text-yellow-200 hover:bg-neutral-700 dark:hover:bg-neutral-800 transition cursor-pointer"
-                        aria-label={`Filter projects by ${tech}`}
+                        className="rounded bg-neutral-900 border border-neutral-800 px-2.5 py-1 text-xs font-medium text-yellow-200"
                       >
                         {tech}
-                      </motion.button>
+                      </span>
                     ))}
                   </div>
-                </motion.div>
-              </article>
+                </div>
+              </motion.a>
             ))}
           </motion.div>
         ) : (
